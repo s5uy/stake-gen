@@ -64,3 +64,11 @@ Three modes:
 ---
 
 *Private — not open source.*
+
+---
+
+## Contact
+
+Interested in buying access or commissioning something similar?
+
+[![Discord](https://img.shields.io/badge/DM%20me%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/987497813854281730)
